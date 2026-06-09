@@ -1,0 +1,512 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NGO Website Feature Highlight (Figma Task) – InAmigos Foundation</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <!-- Font Awesome Icons for Interactive Mockup -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Header Banner -->
+  <header class="figma-header">
+    <div class="figma-brand">
+      <div class="figma-logo">F</div>
+      <div class="figma-title">
+        <h1>NGO Website Feature Highlight</h1>
+        <p>InAmigos Foundation Website UI Redesign – Task 5 (Figma Objective)</p>
+      </div>
+    </div>
+    <div class="figma-badge">Figma Presentation Task</div>
+  </header>
+
+  <!-- Interactive Feature Dashboard -->
+  <main class="figma-dashboard">
+    
+    <!-- Sidebar Menu Tabs -->
+    <aside class="sidebar-panel">
+      <h3 class="sidebar-title">Important Sections</h3>
+      <ul class="feature-menu">
+        <li class="feature-item active" onclick="showFeature('donation')">
+          <i class="fa-solid fa-heart-pulse"></i> Donation Section
+        </li>
+        <li class="feature-item" onclick="showFeature('volunteer')">
+          <i class="fa-solid fa-users"></i> Volunteer Form
+        </li>
+        <li class="feature-item" onclick="showFeature('impact')">
+          <i class="fa-solid fa-chart-line"></i> Impact Showcase
+        </li>
+        <li class="feature-item" onclick="showFeature('testimonials')">
+          <i class="fa-solid fa-quote-left"></i> Testimonials
+        </li>
+        <li class="feature-item" onclick="showFeature('campaigns')">
+          <i class="fa-solid fa-calendar-days"></i> Campaigns & Events
+        </li>
+        <li class="feature-item" onclick="showFeature('contact')">
+          <i class="fa-solid fa-headset"></i> Contact & Support
+        </li>
+      </ul>
+
+      <div class="sidebar-meta">
+        <p>Objective: <strong>Contribute creative ideas & highlight essential features to improve our foundation's web presence.</strong></p>
+        <p>Theme: <strong>Dark/Mint Green Hybrid</strong></p>
+      </div>
+    </aside>
+
+    <!-- Main Content Area -->
+    <section class="main-display">
+      
+      <!-- 1. Donation Section -->
+      <div id="panel-donation" class="feature-showcase-panel active">
+        <div class="showcase-header">
+          <div class="showcase-title">
+            <h2><i class="fa-solid fa-heart-pulse"></i> Donation Section</h2>
+            <p>Convert site visitors into direct supporters through simplified payment flows.</p>
+          </div>
+          <span class="figma-badge-marker" style="background:#3b82f6;">Essential Feature</span>
+        </div>
+
+        <div class="preview-grid">
+          <!-- Left: Interactive Mockup Card -->
+          <div class="mockup-container">
+            <div class="mockup-header-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <div class="donation-card-mock">
+              <span class="figma-badge-marker" style="margin-bottom:12px;">Donation Widget Mock</span>
+              <h3>Support Our Projects</h3>
+              <div class="donation-grid">
+                <button class="donation-btn active">$10</button>
+                <button class="donation-btn">$25</button>
+                <button class="donation-btn">$50</button>
+                <button class="donation-btn">$100</button>
+              </div>
+              <div class="custom-input-wrapper">
+                <span class="currency-symbol">$</span>
+                <input type="number" class="custom-input" placeholder="Other Amount" value="10" />
+              </div>
+              <div class="recurrence-select">
+                <label class="recurrence-label"><input type="radio" name="freq" checked /> One-Time</label>
+                <label class="recurrence-label"><input type="radio" name="freq" /> Monthly</label>
+              </div>
+              <button class="submit-donation-btn" onclick="alert('Thank you for your donation!')">Donate Now</button>
+
+              <div class="transparency-section">
+                <div class="progress-header">
+                  <span>Project Goal: $10,000</span>
+                  <span>82% Raised</span>
+                </div>
+                <div class="progress-bar-container">
+                  <div class="progress-bar-fill"></div>
+                </div>
+                <p style="font-size:0.75rem; color:var(--text-muted);">🛡️ SECURE 256-BIT SSL ENCRYPTION</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Details/Rationale -->
+          <div class="details-panel">
+            <h4 class="details-heading">UX Rationale & Feature Goals</h4>
+            <ul class="details-list">
+              <li>
+                <strong>One-Click Amount Buttons:</strong>
+                Reducing friction. Users prefer selecting predefined amounts over typing manually.
+              </li>
+              <li>
+                <strong>Recurring Donations (Monthly):</strong>
+                Provides predictable funding. Highlighting "Monthly" increases retention.
+              </li>
+              <li>
+                <strong>Transparency Progress Gauge:</strong>
+                Shows where the money goes. Connects donations directly to target outcomes (e.g., meals or trees).
+              </li>
+              <li>
+                <strong>Trust Badges:</strong>
+                Secure checkout seals increase conversion rates by providing visual reassurance.
+              </li>
+            </ul>
+            
+            <div class="figma-annotation-box">
+              <i class="fa-solid fa-lightbulb" style="color: #eab308; margin-right:6px;"></i>
+              <strong>InAmigos Recommendation:</strong> Implement this simplified widget directly in the main Hero block of the new redesign.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 2. Volunteer Form -->
+      <div id="panel-volunteer" class="feature-showcase-panel">
+        <div class="showcase-header">
+          <div class="showcase-title">
+            <h2><i class="fa-solid fa-users"></i> Volunteer Form</h2>
+            <p>Seamlessly onboard volunteers and categorize them by skills/interests.</p>
+          </div>
+          <span class="figma-badge-marker" style="background:#10b981;">User Growth</span>
+        </div>
+
+        <div class="preview-grid">
+          <!-- Left: Interactive Mockup Card -->
+          <div class="mockup-container">
+            <div class="mockup-header-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <div class="volunteer-form-mock">
+              <span class="figma-badge-marker" style="margin-bottom:12px; background:#10b981;">Onboarding Form</span>
+              <div class="form-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="John Doe" />
+              </div>
+              <div class="form-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="john@example.com" />
+              </div>
+              <div class="form-group">
+                <label>Choose Program Area</label>
+                <select>
+                  <option>Education (Bachpan Shala)</option>
+                  <option>Environment (Prakriti)</option>
+                  <option>Animal Welfare (Jeev)</option>
+                  <option>Food Distribution (Seva)</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label>Weekly Availability</label>
+                <div class="interests-grid">
+                  <label class="interest-checkbox"><input type="checkbox" checked /> Weekends</label>
+                  <label class="interest-checkbox"><input type="checkbox" /> Weekdays</label>
+                </div>
+              </div>
+              <button class="submit-donation-btn" style="background:var(--primary)" onclick="alert('Registration received! Welcome to InAmigos!')">Apply as Volunteer</button>
+            </div>
+          </div>
+
+          <!-- Right: Details/Rationale -->
+          <div class="details-panel">
+            <h4 class="details-heading">UX Rationale & Feature Goals</h4>
+            <ul class="details-list">
+              <li>
+                <strong>Interest Categorization:</strong>
+                Enables volunteers to choose exactly what projects match their expertise (e.g. food prep, digital marketing, tutoring).
+              </li>
+              <li>
+                <strong>Simplified Onboarding:</strong>
+                Keep forms short (less than 4 fields initially) to prevent drop-off. Capture secondary info later.
+              </li>
+              <li>
+                <strong>Certificate/Incentive Highlight:</strong>
+                Directly mention key perks (like Certificates of Completion, letters of recommendation, network events).
+              </li>
+            </ul>
+            
+            <div class="figma-annotation-box">
+              <i class="fa-solid fa-lightbulb" style="color: #eab308; margin-right:6px;"></i>
+              <strong>InAmigos Recommendation:</strong> Direct link to this form from the main Nav ("Join Us" menu) and include a progress stepper.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Impact Showcase -->
+      <div id="panel-impact" class="feature-showcase-panel">
+        <div class="showcase-header">
+          <div class="showcase-title">
+            <h2><i class="fa-solid fa-chart-line"></i> Impact Showcase</h2>
+            <p>Prove transparency and build credibility using measurable statistics.</p>
+          </div>
+          <span class="figma-badge-marker" style="background:#ec4899;">Credibility</span>
+        </div>
+
+        <div class="preview-grid">
+          <!-- Left: Interactive Mockup Card -->
+          <div class="mockup-container">
+            <div class="mockup-header-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <div class="impact-showcase-mock">
+              <span class="figma-badge-marker" style="margin-bottom:4px; background:#ec4899;">Interactive Stats Dashboard</span>
+              
+              <div class="impact-stats-grid">
+                <div class="impact-stat-card">
+                  <div class="impact-stat-number">50,000+</div>
+                  <div class="impact-stat-label">Meals Served</div>
+                </div>
+                <div class="impact-stat-card">
+                  <div class="impact-stat-number">20,000+</div>
+                  <div class="impact-stat-label">Trees Planted</div>
+                </div>
+                <div class="impact-stat-card">
+                  <div class="impact-stat-number">30,000+</div>
+                  <div class="impact-stat-label">Interns Trained</div>
+                </div>
+                <div class="impact-stat-card">
+                  <div class="impact-stat-number">5+</div>
+                  <div class="impact-stat-label">Cities Reached</div>
+                </div>
+              </div>
+
+              <div class="live-feed">
+                <div class="live-dot"></div>
+                <span><strong>Live:</strong> 150 seedlings planted today in Sector 4</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Details/Rationale -->
+          <div class="details-panel">
+            <h4 class="details-heading">UX Rationale & Feature Goals</h4>
+            <ul class="details-list">
+              <li>
+                <strong>Data-Driven Storytelling:</strong>
+                Concrete metrics build trust. A numerical representation is more memorable than generic text.
+              </li>
+              <li>
+                <strong>Animated Counters:</strong>
+                Using numeric rollups when the user scrolls down to that section catches visual attention.
+              </li>
+              <li>
+                <strong>Live Action Ticker:</strong>
+                Updates showing real-time activities make the foundation feel active and alive.
+              </li>
+            </ul>
+            
+            <div class="figma-annotation-box">
+              <i class="fa-solid fa-lightbulb" style="color: #eab308; margin-right:6px;"></i>
+              <strong>InAmigos Recommendation:</strong> Position this block immediately below the Hero segment on the landing page for maximum first-impression power.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Testimonials -->
+      <div id="panel-testimonials" class="feature-showcase-panel">
+        <div class="showcase-header">
+          <div class="showcase-title">
+            <h2><i class="fa-solid fa-quote-left"></i> Testimonials</h2>
+            <p>Validate the organization's efforts through third-party stories and reviews.</p>
+          </div>
+          <span class="figma-badge-marker" style="background:#a259ff;">Social Proof</span>
+        </div>
+
+        <div class="preview-grid">
+          <!-- Left: Interactive Mockup Card -->
+          <div class="mockup-container">
+            <div class="mockup-header-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <div class="testimonial-mock">
+              <span class="figma-badge-marker" style="margin-bottom:12px; background:#a259ff;">Slide Preview</span>
+              <div class="testimonial-avatar">SP</div>
+              <p class="testimonial-text">"Volunteering with InAmigos on the Prakriti campaign changed how I look at environmental action. They organize everything perfectly!"</p>
+              <div class="testimonial-author">Siddharth Patel</div>
+              <div class="testimonial-role">Volunteer since 2024</div>
+              
+              <div class="testimonial-dots">
+                <span class="testimonial-dot"></span>
+                <span class="testimonial-dot active"></span>
+                <span class="testimonial-dot"></span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Details/Rationale -->
+          <div class="details-panel">
+            <h4 class="details-heading">UX Rationale & Feature Goals</h4>
+            <ul class="details-list">
+              <li>
+                <strong>Human Faces & Names:</strong>
+                Including real photographs, full names, and years active builds authentication.
+              </li>
+              <li>
+                <strong>Diverse Perspectives:</strong>
+                Highlight quotes from volunteers, interns, beneficiary families, and corporate CSR partners.
+              </li>
+              <li>
+                <strong>Media Embed:</strong>
+                If possible, links to quick 30-second YouTube shorts or reels showing volunteers in action.
+              </li>
+            </ul>
+            
+            <div class="figma-annotation-box">
+              <i class="fa-solid fa-lightbulb" style="color: #eab308; margin-right:6px;"></i>
+              <strong>InAmigos Recommendation:</strong> Showcase testimonials alongside their corresponding program tabs (e.g. show education testimonials next to the Bachpan Shala description).
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Campaigns & Events -->
+      <div id="panel-campaigns" class="feature-showcase-panel">
+        <div class="showcase-header">
+          <div class="showcase-title">
+            <h2><i class="fa-solid fa-calendar-days"></i> Campaigns & Events</h2>
+            <p>Promote physical events and active donation drives with deadlines.</p>
+          </div>
+          <span class="figma-badge-marker" style="background:#f24e1e;">Engagement</span>
+        </div>
+
+        <div class="preview-grid">
+          <!-- Left: Interactive Mockup Card -->
+          <div class="mockup-container">
+            <div class="mockup-header-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <div class="campaigns-mock">
+              <span class="figma-badge-marker" style="margin-bottom:4px; background:#f24e1e;">Active Campaigns</span>
+              
+              <div class="campaign-row">
+                <div class="campaign-row-header">
+                  <span class="campaign-row-title">🌳 Green Drive Sector 5</span>
+                  <span class="campaign-row-status">Active</span>
+                </div>
+                <div class="progress-bar-container" style="height:6px;">
+                  <div class="progress-bar-fill" style="width: 65%;"></div>
+                </div>
+                <div class="progress-header" style="font-size:0.7rem;">
+                  <span>650/1000 Saplings</span>
+                  <span>June 15, 2026</span>
+                </div>
+              </div>
+
+              <div class="campaign-row">
+                <div class="campaign-row-header">
+                  <span class="campaign-row-title">🍱 Bachpan Shala Food Distribution</span>
+                  <span class="campaign-row-status" style="background:rgba(59,130,246,0.1); color:#3b82f6;">Completed</span>
+                </div>
+                <div class="progress-bar-container" style="height:6px;">
+                  <div class="progress-bar-fill" style="width: 100%; background:var(--accent-blue)"></div>
+                </div>
+                <div class="progress-header" style="font-size:0.7rem;">
+                  <span>1200 Meals Distributed</span>
+                  <span>Goal Achieved</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Details/Rationale -->
+          <div class="details-panel">
+            <h4 class="details-heading">UX Rationale & Feature Goals</h4>
+            <ul class="details-list">
+              <li>
+                <strong>Urgency Markers:</strong>
+                Timers, progress indicators, and registration deadlines encourage immediate sign-ups.
+              </li>
+              <li>
+                <strong>Calendar Integration:</strong>
+                An "Add to Calendar" button (Google/Outlook) on event cards makes it easy for attendees to remember the event.
+              </li>
+              <li>
+                <strong>Sponsor Highlights:</strong>
+                Visual representation of logos of local partners backing specific events creates corporate trust.
+              </li>
+            </ul>
+            
+            <div class="figma-annotation-box">
+              <i class="fa-solid fa-lightbulb" style="color: #eab308; margin-right:6px;"></i>
+              <strong>InAmigos Recommendation:</strong> Link this database directly to the blog or photo gallery so users see photos from completed drives.
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Contact & Support -->
+      <div id="panel-contact" class="feature-showcase-panel">
+        <div class="showcase-header">
+          <div class="showcase-title">
+            <h2><i class="fa-solid fa-headset"></i> Contact & Support Section</h2>
+            <p>Ensure that beneficiaries, corporate sponsors, and volunteers get immediate assistance.</p>
+          </div>
+          <span class="figma-badge-marker" style="background:#0284c7;">Support</span>
+        </div>
+
+        <div class="preview-grid">
+          <!-- Left: Interactive Mockup Card -->
+          <div class="mockup-container">
+            <div class="mockup-header-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+            </div>
+            <div class="contact-mock">
+              <span class="figma-badge-marker" style="margin-bottom:4px; background:#0284c7;">Live Support Mockup</span>
+              
+              <div class="chat-box">
+                <div class="chat-msg agent">Hello! Thanks for reaching out. How can I help you support InAmigos today?</div>
+                <div class="chat-msg user">Hi! I want to inquire about corporate CSR partnership opportunities.</div>
+                <div class="chat-msg agent">That's wonderful! You can select "Partnership/CSR Inquiry" from the dropdown form below, or I can connect you with our lead coordinator right now.</div>
+              </div>
+
+              <div class="form-group" style="margin-bottom:0;">
+                <input type="text" placeholder="Type a message..." style="padding:8px 12px; font-size:0.8rem;" />
+              </div>
+            </div>
+          </div>
+
+          <!-- Right: Details/Rationale -->
+          <div class="details-panel">
+            <h4 class="details-heading">UX Rationale & Feature Goals</h4>
+            <ul class="details-list">
+              <li>
+                <strong>Channel Categorization:</strong>
+                Separate entry points for general users vs corporate/donation inquiries to route submissions properly.
+              </li>
+              <li>
+                <strong>FAQ Dropdown Panel:</strong>
+                Reduces manual support load by answering common inquiries (e.g. tax benefit details, internship certificates) directly.
+              </li>
+              <li>
+                <strong>Social Media Quick Links:</strong>
+                Direct access to WhatsApp Support, Instagram DM, and email, meeting users where they are active.
+              </li>
+            </ul>
+            
+            <div class="figma-annotation-box">
+              <i class="fa-solid fa-lightbulb" style="color: #eab308; margin-right:6px;"></i>
+              <strong>InAmigos Recommendation:</strong> Implement a floating WhatsApp widget in the bottom-right corner of all web pages for immediate reach.
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </section>
+  </main>
+
+  <!-- Figma Design Mockup Infographic Showcase -->
+  <section class="figma-image-showcase">
+    <div class="showcase-header">
+      <div class="showcase-title">
+        <h2><i class="fa-solid fa-palette"></i> Figma Layout & Mockup Showcase</h2>
+        <p>A visual high-fidelity representation highlighting how these essential sections fit together.</p>
+      </div>
+      <span class="figma-badge-marker" style="background:#a259ff;">Design Asset</span>
+    </div>
+
+    <div class="figma-image-container">
+      <div class="figma-image-overlay-badge">
+        <i class="fa-solid fa-circle" style="color:#10b981; font-size:0.6rem;"></i> High-Fidelity UI Presentation
+      </div>
+      <img src="figma_design_mockup.png" alt="Figma High-Fidelity NGO UI Mockup" />
+    </div>
+  </section>
+
+  <!-- JavaScript to control Tabs -->
+  <script>
+    function showFeature(featureName) {
+      // Deactivate all menu items
+      const items = document.querySelectorAll('.feature-item');
+      items.forEach(item => item.classList.remove('active'));
+
+      // Activate clicked menu item
+      event.currentTarget.classList.add('active');
+
+      // Hide all panels
+      const panels = document.querySelectorAll('.feature-showcase-panel');
+      panels.forEach(panel => panel.classList.remove('active'));
+
+      // Show the selected panel
+      document.getElementById('panel-' + featureName).classList.add('active');
+    }
+  </script>
+</body>
+</html>
